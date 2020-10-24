@@ -3,6 +3,7 @@
 
 # Preprocessing
 * [Outlier Detection - WIP](https://www.notion.so/Outlier-Detection-cbaa314a8ff3492c830da0093b32bcf9)
+* [The Data Pre-Processing](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/The-Data-Pre-Processing)
 
 # Machine Learning Algorithm
 ## Classification
