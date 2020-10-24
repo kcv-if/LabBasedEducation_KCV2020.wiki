@@ -52,8 +52,9 @@ Data Splitting adalah kegiatan membagi dataset menjadi beberapa bagian untuk mel
 1. **Manual** -> Membagi data dengan mengedit secara langsung data yang kita punya dengan rasio yang diinginkan
 2. **Train Test Split** -> Membagi data secara random menjadi dua bagian<br>
 ![image](https://user-images.githubusercontent.com/55347970/97088989-d323ae80-165e-11eb-8385-67bb00680690.png)
-<br> 3. **KFold** -> Membagi data menjadi train test sebanyak K Fold dengan elemen bergantian
-<br> 4. **Shuffle Split** -> Membagi data menjadi train test sebanyak N<br>
+<br> 3. **KFold** -> Membagi data menjadi train test sebanyak K Fold dengan elemen bergantian<br>
 ![image](https://user-images.githubusercontent.com/55347970/97089074-7e346800-165f-11eb-8649-c84a95dec307.png)
+<br> 4. **Shuffle Split** -> Membagi data menjadi train test sebanyak N<br>
+![image](https://user-images.githubusercontent.com/55347970/97089254-c3a56500-1660-11eb-9ba7-a046aa084b54.png)
 
 ### [link to presentation](https://docs.google.com/presentation/d/14pxfP80gfW1-sXWMlUwRpPWZzqjwUWRfzesEGSnxTpg/edit?usp=sharing)
