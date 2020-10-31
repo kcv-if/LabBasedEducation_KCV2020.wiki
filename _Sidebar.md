@@ -9,6 +9,7 @@
 ## Classification
 
 ## Regression
+* [Linear Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Linear-Regression)
 * [Penjelasan singkat SVM (WIP)](https://www.notion.so/Support-Vector-Regression-440303515fb84560b8b7aad2e5b51291)
 ## Clustering
 
