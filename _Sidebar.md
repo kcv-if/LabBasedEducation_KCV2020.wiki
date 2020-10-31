@@ -14,4 +14,4 @@
 ## Clustering
 
 # Other Resources
-* [https://github.com/ranggakd/Orange_Tutorial/wiki](https://github.com/ranggakd/Orange_Tutorial/wiki)
+* [Orange Tutorial](https://github.com/ranggakd/Orange_Tutorial/wiki)
