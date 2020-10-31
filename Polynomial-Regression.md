@@ -125,6 +125,28 @@ Selanjutnya kita akan mencoba menerapkan penggunaan Polynomial Regression untuk 
 
 ![Gambar](https://github.com/kcv-if/LabBasedEducation_KCV2020/blob/main/poly_reg/salary_dataset.jpeg)
 
+Kita coba untuk memplotkan datasetnya menggunakan matplotlib.
+```
+import numpy as np
+import matplotlib.pyplot as plt
+
+np.random.seed(0)
+x = np.array([[1],[2],[3],[4],[5],[6],[7],[8],[9],[10]])
+y = np.array([[45000],
+              [50000],
+              [60000],
+              [80000],
+              [110000],
+              [150000],
+              [200000],
+              [300000],
+              [500000],
+              [1000000]])
+plt.scatter(x,y)
+plt.show()
+```
+
+
 Kalau kita cermati grafik data yang kita miliki tidak berbentuk linear, tetapi mari kita coba implementasikan Simple Linear Regression:
 
 ```
