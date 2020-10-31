@@ -35,7 +35,7 @@ Kita dapat melakukan drop pada **P(d)** karena itu merupakan konstan dan digunak
 
 ## Classifier
 
-Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan nilai biner atau kategorikal. Mengapa dinamakan *naive* atau *idiot* Bayes 🤡 karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
+Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan **nilai biner** atau **kategorikal**. Mengapa dinamakan *naive* atau *idiot* Bayes 🤡 karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
 
 ## Representasi yang Digunakan
 
@@ -80,9 +80,13 @@ Jika kita memiliki variable nilai masukan yang lebih, maka kita dapat memperluas
 
 ![Rumus 10](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/10.png)
 
+## Tambahan
+
 Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan kecepatan 1.5 🏃‍♂️🏃‍♀️
 
 ![[Video Penjelasan Naive Bayes](https://www.youtube.com/watch?v=O2L2Uv9pdDA)](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/naive_bayes_video.png)
+
+Selain menjadi *classifier*, Naive Bayes dapat dimanfaatkan untuk **pendekatan** masalah regresi seperti pada [Medium berikut](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
 ## Implementasi pada Orange
 
@@ -93,5 +97,7 @@ Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan 
 [Naive Bayes for Machine Learning](https://machinelearningmastery.com/naive-bayes-for-machine-learning/)
 
 [Video Penjelasan Naive Bayes](https://www.youtube.com/watch?v=O2L2Uv9pdDA)
+
+[Introduction to Bayesian Linear Regression](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
 [Dokumentasi Widget Naive Bayes pada Orange](https://orange.biolab.si/widget-catalog/model/naivebayes/)
