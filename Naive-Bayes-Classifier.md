@@ -8,6 +8,27 @@ Teoream Bayes dinyatakan sebagai berikut:
 
 ![Rumus 1](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/1.png)
 
+Dimana:
+* **P(h|d)** adalah probabilitas hipotesis h terhadap data d yang diberikan. Ini juga termasuk **conditional probability**, dimana probabilitas h jika ada d. Ini sering disebut **posterior probability**
+* **P(d|h)** adalah probabilitas data d terhadap hipotesis h yang diberikan benar. Ini juga termasuk **conditional probability**, dimana probabilitas d jika ada h
+* **P(h)** adalah probabilitas hipotesis h benar terjadi terlepas data yang ada. Ini disebut dengan **prior probability** dari h
+* **P(d)** adalah probabilitas data d terlepas apapun hipotesisnya
+
+Setelah melakukan perhitungan *posterior probability* untuk sejumlah hipotesis berbeda, maka kita dapat menyeleksinya dengan probabilitas terbesar. Ini adalah hipotesis termungkin terbesar dan dapat disebut sebagai  hipotesis **maximum a posteriori (MAP)**.
+
+Dapat ditulis sebagai berikut:
+
+![Rumus 2](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/2.png)
+
+atau
+
+![Rumus 3](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/3.png)
+
+atau
+
+![Rumus 4](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/4.png)
+
+Kita dapat drop ****
 
 ## Referensi
 
