@@ -220,3 +220,7 @@ Maka kita akan mendapatkan hasil
 ```
 array([[158862.45265155]])
 ```
+
+sumber:
+* https://towardsdatascience.com/polynomial-regression-bbe8b9d97491
+* https://medium.com/@adriantoto/memprediksi-gaji-dengan-polynomial-regression-5eb665063da7
