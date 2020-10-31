@@ -35,7 +35,9 @@ Kita dapat melakukan drop pada **P(d)** karena itu merupakan konstan dan digunak
 
 ## Classifier
 
-Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan **nilai biner** atau **kategorikal**. Mengapa dinamakan *naive* atau *idiot* Bayes 🤡 karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
+Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan **nilai biner** atau **kategorikal**.
+
+Mengapa dinamakan *naive* atau *idiot* Bayes 🤡 karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
 
 ## Representasi yang Digunakan
 
