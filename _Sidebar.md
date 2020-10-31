@@ -10,8 +10,9 @@
 
 ## Regression
 * [Polynomial Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Polynomial-Regression)
-* [Penjelasan singkat SVM (WIP)](https://www.notion.so/Support-Vector-Regression-440303515fb84560b8b7aad2e5b51291)
+
 ## Clustering
+* [SVM Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Support-Vector-Machine-Classifier)
 
 # Other Resources
 * [Orange Tutorial](https://github.com/ranggakd/Orange_Tutorial/wiki)
