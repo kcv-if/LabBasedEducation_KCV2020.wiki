@@ -76,9 +76,13 @@ Kita dapat memilih kelas yang memiliki nilai perhitungan terbesar. Kita dapat me
 
 ![Rumus 9](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/9.png)
 
-Jika kita memiliki variable nilai masukan yang lebih kita dapat memperluas contoh diatas. Misalnya, katakan kita memiliki atribut `car` dengan nilai `working` dan `broken`. Kita dapat melakukan perkalian pada probabilitas kedalam persamaan. Perhitungan dibawah adalah untuk kelas label `go_out` dengan tambahan masukan kelas variabel `car = working`:
+Jika kita memiliki variable nilai masukan yang lebih, maka kita dapat memperluas contoh diatas. Misalnya, katakan kita memiliki atribut `car` dengan nilai `working` dan `broken`. Kita dapat melakukan perkalian pada probabilitas kedalam persamaan. Perhitungan dibawah adalah untuk kelas label `go_out` dengan tambahan masukan kelas variabel `car = working`:
 
 ![Rumus 10](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/10.png)
+
+Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan kecepatan 1.5 🏃‍♂️🏃‍♀️
+
+![[Video Penjelasan Naive Bayes](https://www.youtube.com/watch?v=O2L2Uv9pdDA)](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/naive_bayes_video.png)
 
 ## Implementasi pada Orange
 
