@@ -14,14 +14,13 @@ Teknik dasar yang menciptakan SVM adalah maximal margin classifier. Maximal marg
 
 Secara gambaran, linear kernel memisahkan kelas dengan *hyperplane* dua dimensi atau garis lurus. Persamaan kernelnya adalah 
 
-$$K(x, xi) = (x * xi)
-$$
+![Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/linear_kernel_eq.png](Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/linear_kernel_eq.png)
 
 Penggunaan pada *sklearn*, dapat menggunakan [LinearSVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html#sklearn.svm.LinearSVC) atau [SVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC). Jika menggunakan LinearSVC, maka persamaan umumnya (dapat dilihat pada referensi sklearn):
 
-$$min_{w,b}\frac{1}{2}w^2 + C \sum_{i=1}^{l} max(0, y_i(w^T \phi (x_i)+b))$$
+![Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/linear_kernel_eq_2.png](Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/linear_kernel_eq_2.png)
 
-$l$ adalah banyaknya *support vector*, $C$ adalah hyperparameter regularisasi, $w$ adalah vektor bobot (*weight*) yang didapatkan dari *support vector v*, $\phi(x_i)$ adalah [Euler's totient function](https://en.wikipedia.org/wiki/Euler%27s_totient_function#:~:text=In%20number%20theory%2C%20Euler's%20totient,be%20called%20Euler's%20phi%20function.&text=For%20example%2C%20the%20totatives%20of,%2C%205%2C%207%20and%208.) dari $x_i$. Penggunaan LinearSVC tidak dapat dibuah kernelnya karena tidak menggunakan dualitas yang menghitung *[inner product](https://en.wikipedia.org/wiki/Inner_product_space)* linear antar data training. Juga dengan LinearSVC mengaplikasikan *loss function [Hinge Loss](https://en.wikipedia.org/wiki/Hinge_loss)*. Untuk penjelasan lebih dalam, dapat dilihat disumber referensi bawah.
+_l_ adalah banyaknya *support vector*, _C_ adalah hyperparameter regularisasi, $w$ adalah vektor bobot (*weight*) yang didapatkan dari *support vector v*, phi(xi) adalah [Euler's totient function](https://en.wikipedia.org/wiki/Euler%27s_totient_function#:~:text=In%20number%20theory%2C%20Euler's%20totient,be%20called%20Euler's%20phi%20function.&text=For%20example%2C%20the%20totatives%20of,%2C%205%2C%207%20and%208.) dari $x_i$. Penggunaan LinearSVC tidak dapat dibuah kernelnya karena tidak menggunakan dualitas yang menghitung *[inner product](https://en.wikipedia.org/wiki/Inner_product_space)* linear antar data training. Juga dengan LinearSVC mengaplikasikan *loss function [Hinge Loss](https://en.wikipedia.org/wiki/Hinge_loss)*. Untuk penjelasan lebih dalam, dapat dilihat disumber referensi bawah.
 
 # Hyperparameter
 
@@ -47,7 +46,7 @@ Untuk melakukan perhitungan data yang memiliki dimensi besar, SVM dapat mengguna
 
 ### Polynomial Kernel
 
-$$K(x,xi) = (x * xi + c)^d$$
+![Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/poly_kernel_eq.png](Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/poly_kernel_eq.png)
 
 Dengan kernel ini, data akan ditransformasikan sesuai nilai *d* yaitu dimensi, dengan nilai *c* adalah konstan. Degree of freedom *d* akan melakukan transformasi sehingga *hyperplane* dimensi *d-1* dapat terbentuk dan memisahkan kelas-kelas berdasarkan *support vector*. Semakin besar nilai *d* akan menyebabkan *overfitting*. 
 
@@ -55,7 +54,7 @@ Pada *sklearn*, dapat menggunakan [SVC](https://scikit-learn.org/stable/modules/
 
 ### Radial Based Function (RBF)
 
-$$K(x,xi) = \exp(-\gamma\|x – xi\|^2)$$
+![Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/rbf_kernel_eq.png](Support%20Vector%20Machine%20Classifier%20530bf2695cfc4e7fb19cd2c7048156ea/rbf_kernel_eq.png)
 
 Kernel RBF merupakan kernel default pada [SVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC) karena memiliki kemampuan untuk komputasi data dimensi besar tanpa perlu melakukan transformasi data sesungguhnya. Dengan perhitungan kernel RBF, hasil dari perhitungan tersebut merupakan representasi dimensi tingginya. 
 
