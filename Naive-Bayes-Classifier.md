@@ -2,9 +2,9 @@
 
 ## Pengantar
 
-Di pembelajaran mesin / *machine learning*, kita sering menyeleksi hipotesis terbaik (h) dari data yang diberikan (d). Pada masalah klasifikasi, hipotesis kita (h) merupakan kelas untuk dimasukkan pada data baru (d). Cara termudah untuk menyeleksi hipotesis paling memungkinkan terhadap data yang diberikan adalah dengan menggunakan pengetahuan awal mengenai masalah tersebut. Teorema Bayes menyediakan cara dengan melakukan perhitungan probabilitas dari hipotesis terhadap pengetahuan awal yang diberikan.
+Di pembelajaran mesin / *machine learning*, kita sering menyeleksi **hipotesis** terbaik **(h)** dari **data** yang diberikan **(d)**. Pada masalah klasifikasi, **hipotesis kita (h) merupakan kelas** untuk dimasukkan pada **data baru (d)**. Cara termudah untuk menyeleksi hipotesis paling memungkinkan terhadap data yang diberikan adalah dengan menggunakan pengetahuan awal mengenai masalah tersebut. Teorema Bayes menyediakan cara dengan melakukan perhitungan probabilitas dari hipotesis terhadap pengetahuan awal yang diberikan.
 
-Teoream Bayes dinyatakan sebagai berikut:
+💡 Teorema Bayes dinyatakan sebagai berikut:
 
 ![Rumus 1](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/1.png)
 
@@ -17,7 +17,7 @@ Dimana:
 
 Setelah melakukan perhitungan *posterior probability* untuk sejumlah hipotesis berbeda, maka kita dapat menyeleksinya dengan probabilitas terbesar. Ini adalah hipotesis termungkin terbesar dan dapat disebut sebagai  hipotesis **maximum a posteriori (MAP)**.
 
-Dapat ditulis sebagai berikut:
+💡 Dapat ditulis sebagai berikut:
 
 ![Rumus 2](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/2.png)
 
@@ -35,7 +35,7 @@ Kita dapat melakukan drop pada **P(d)** karena itu merupakan konstan dan digunak
 
 ## Classifier
 
-Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan nilai biner atau kategorikal. Mengapa dinamakan *naive* atau *idiot* Bayes karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
+Naive Bayes merupakan algoritma klasifikasi untuk klasifikasi biner (2 kelas) dan klasifikasi *multi-class*. Teknik ini mudah dipahami ketika dideskripsikan menggunakan masukan nilai biner atau kategorikal. Mengapa dinamakan *naive* atau *idiot* Bayes 🤡 karena perhitungan dari probabilitas untuk tiap hipotesis disimplifikasi untuk memudahkan kepraktisan perhitungan. Daripada mencoba menghitung nilai dari tiap atribut **P(d1, d2, ..., dn|h)** sekaligus, mereka berasumsi bersyarat secara independen terhadap nilai target yang diberikan dan dihitung sebagai **P(d1|h) * P(d2|h) * ... * P(dn|h)** dan seterusnya. Ini adalah asumsi yang sangat kuat yang paling tak mungkin dalam data nyata, yaitu bahwa atribut tak berinteraksi. Namun demikian, pendekatan ini bekerja dengan sangat baik pada data dimana asumsi ini tak berlaku.
 
 ## Representasi yang Digunakan
 
@@ -56,6 +56,34 @@ Probabilitas kelas adalah frekuensi dari jumlah data yang termasuk pada suatu ke
 
 Pada kasus sederhana tiap kelas akan memiliki probabilitas dari 0.5 atau 50% untuk klasifikasi biner dengan jumlah data yang sama pada tiap kelas.
 
+### Perhitungan Probabilitas Bersyarat
+
+Probabilitas bersyarat adalah frekuensi tiap atribut nilai untuk nilai kelas yang diberikan dibagi oleh frekuensi data yang ada pada nilai kelas tersebut. Misalnya, jika atribut `weather` memiliki nilai `sunny` dan `rainy` dan kelas atribut memiliki nilai kelas `go_out` dan `stay_home`, maka probabilitas bersyarat untuk tiap nilai atribut untuk tiap nilai kelas dapat dihitung sebagai berikut:
+
+![Rumus 7](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/7.png)
+
+## Melakukan Prediksi dengan Model Naive Bayes
+
+Diberikan model Naive Bayes, kamu dapat membuat prediksi untuk data baru menggunakan Teorema Bayes berikut:
+
+![Rumus 4](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/4.png)
+
+Menggunakan contoh diatas sebelumnya, jika data baru dengan nilai atribut `weather = sunny`, maka dapat dihitung sebagai berikut:
+
+![Rumus 8](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/8.png)
+
+Kita dapat memilih kelas yang memiliki nilai perhitungan terbesar. Kita dapat merubah nilai ini ke dalam bentuk probabilitas dengan menormalisasi mereka sebagai berikut:
+
+![Rumus 9](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/9.png)
+
+Jika kita memiliki variable nilai masukan yang lebih kita dapat memperluas contoh diatas. Misalnya, katakan kita memiliki atribut `car` dengan nilai `working` dan `broken`. Kita dapat melakukan perkalian pada probabilitas kedalam persamaan. Perhitungan dibawah adalah untuk kelas label `go_out` dengan tambahan masukan kelas variabel `car = working`:
+
+![Rumus 10](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/10.png)
+
+## Implementasi pada Orange
+
+
+
 ## Referensi
 
 [Naive Bayes for Machine Learning](https://machinelearningmastery.com/naive-bayes-for-machine-learning/)
@@ -63,5 +91,3 @@ Pada kasus sederhana tiap kelas akan memiliki probabilitas dari 0.5 atau 50% unt
 [Video Penjelasan Naive Bayes](https://www.youtube.com/watch?v=O2L2Uv9pdDA)
 
 [Dokumentasi Widget Naive Bayes pada Orange](https://orange.biolab.si/widget-catalog/model/naivebayes/)
-
-[Video Penjelasan Gaussian Bayes](https://www.youtube.com/watch?v=H3EjCKtlVog)
