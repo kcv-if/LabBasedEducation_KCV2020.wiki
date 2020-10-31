@@ -145,7 +145,7 @@ y = np.array([[45000],
 plt.scatter(x,y)
 plt.show()
 ```
-
+![Gambar](https://github.com/kcv-if/LabBasedEducation_KCV2020/blob/main/poly_reg/dataset_plot.jpeg)
 
 Kalau kita cermati grafik data yang kita miliki tidak berbentuk linear, tetapi mari kita coba implementasikan Simple Linear Regression:
 
