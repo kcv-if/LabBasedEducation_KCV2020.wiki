@@ -84,13 +84,13 @@ Jika kita memiliki variable nilai masukan yang lebih, maka kita dapat memperluas
 
 Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan kecepatan 1.5 🏃‍♂️🏃‍♀️
 
-![[Video Penjelasan Naive Bayes](https://www.youtube.com/watch?v=O2L2Uv9pdDA)](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/naive_bayes_video.png)
+[![Watch this on 1.5 speed!](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/naive_bayes_video.png)](https://www.youtube.com/watch?v=O2L2Uv9pdDA "Watch this on 1.5 speed!")
 
 Selain menjadi *classifier*, Naive Bayes dapat dimanfaatkan untuk **pendekatan** masalah regresi seperti pada [Medium berikut](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
 ## Implementasi pada Orange
 
-
+to be continued 🙏
 
 ## Referensi
 
