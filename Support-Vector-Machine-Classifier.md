@@ -62,6 +62,8 @@ Parameter $\gamma$ atau *gamma* merupakan parameter untuk menentukan perhitungan
 
 # Referensi
 
+[Support Vector Machine Classifier](https://www.notion.so/Support-Vector-Machine-Classifier-40440c1e1dfa449b83b0429d9e67d97a)
+
 [Support Vector Regression](https://www.notion.so/Support-Vector-Regression-440303515fb84560b8b7aad2e5b51291)
 
 [Support Vector Machine (Detailed Explanation)](https://towardsdatascience.com/support-vector-machine-support-vector-classifier-maximal-margin-classifier-22648a38ad9c)
