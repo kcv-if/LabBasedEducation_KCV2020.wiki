@@ -1,6 +1,6 @@
 > Linear Regression membutuhkan hubungan yang linear antara dependent variable dan independent variable. Namun bagaimana jika persebaran data lebih kompleks seperti yang ditunjukkan oleh gambar di bawah? Bisakah model linear digunakan untuk data non-linear? Bagaimana kita dapat membuat sebuah kurva yang terbaik untuk data tesebut?
 
-![Gambar](./data_poly_example.png)
+![Gambar](https://github.com/kcv-if/LabBasedEducation_KCV2020/blob/main/poly_reg/data_poly.png)
 
 ## Kenapa Polynomial Regression?
 
