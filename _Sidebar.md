@@ -7,6 +7,7 @@
 
 # Machine Learning Algorithm
 ## Classification
+* [SVM Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Support-Vector-Machine-Classifier)
 
 ## Regression
 * [Linear Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Linear-Regression)
@@ -14,7 +15,6 @@
 * [Polynomial Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Polynomial-Regression)
 
 ## Clustering
-* [SVM Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Support-Vector-Machine-Classifier)
 
 # Other Resources
 * [Orange Tutorial](https://github.com/ranggakd/Orange_Tutorial/wiki)
