@@ -1,0 +1,1 @@
+[Notebook](https://www.notion.so/Support-Vector-Machine-Classifier-40440c1e1dfa449b83b0429d9e67d97a)
