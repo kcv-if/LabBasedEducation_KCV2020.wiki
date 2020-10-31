@@ -8,6 +8,7 @@
 # Machine Learning Algorithm
 ## Classification
 * [SVM Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Support-Vector-Machine-Classifier)
+* [Naive Bayes Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Naive-Bayes-Classifier)
 
 ## Regression
 * [Linear Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Linear-Regression)
