@@ -38,3 +38,5 @@ K-NN dari x adalah titik data yang memiliki jarak k **terkecil** ke x.
 [Pengenalan KNN](https://www.advernesia.com/blog/data-science/pengertian-dan-cara-kerja-algoritma-k-nearest-neighbours-knn/)
 
 [KNN Pada Orange](https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html)
+
+[Video Tutorial](https://youtu.be/t1UiBaoJyK4)
