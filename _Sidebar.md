@@ -18,6 +18,7 @@
 * [SVM Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Support-Vector-Machine-Classifier)
 * [Naive Bayes Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Naive-Bayes-Classifier)
 * [Gaussian Bayes Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Gaussian-Bayes-Classifier)
+* [Nearest Neighbor Classifier](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Gaussian-Bayes-Classifier)
 
 ### Regression
 
