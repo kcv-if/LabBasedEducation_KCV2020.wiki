@@ -26,17 +26,23 @@ Ilustrasi:
 
 ![Setelah mendapatkan varian kita bisa mendapatkan deviasi standar](https://www.mathsisfun.com/data/images/statistics-standard-deviation.gif "Setelah mendapatkan varian kita bisa mendapatkan deviasi standar")
 
-## Pembelajaran Naive Bayes
+## Pembelajaran Gaussian Naive Bayes
 
-Pembelajaran model Naive Bayes dari data latih cepat. Pelatihan cepat karena hanya probabilitas tiap kelas dan probabilitas tiap kelas terhadap nilai masukan yang berbeda yang dihitung. Tak ada koefisien yang perlu disesuaikan untuk prosedur optimasi
+Sederhananya kita hanya menghitung rataan dan deviasi standar seperti pada rumus sebelumnya.
 
-### Perhitungan Probabilitas Kelas
+![Rumus 11](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/11.png)
 
-Probabilitas kelas adalah frekuensi dari jumlah data yang termasuk pada suatu kelas dibagi oleh jumlah data keseluruhan. Misalnya, pada klasifikasi biner probabilitas dari data yang termasuk ke dalam kelas 1 akan dihitung sebagai:
+![Rumus 12](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/12.png)
 
-![Rumus 6](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/6.png)
+Dimana:
 
-Pada kasus sederhana tiap kelas akan memiliki probabilitas dari 0.5 atau 50% untuk klasifikasi biner dengan jumlah data yang sama pada tiap kelas.
+* x merupakan nilai masukan
+* n adalah jumlah total data
+* xi adalah nilai spesifik dari variabel x untuk data ke-i
+
+## Melakukan Prediksi dengan Model Gaussian Naive Bayes
+
+
 
 ## Referensi
 
