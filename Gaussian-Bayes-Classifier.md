@@ -42,9 +42,9 @@ Dimana:
 
 ## Melakukan Prediksi dengan Model Gaussian Naive Bayes
 
-Probabilitas dari nilai x dihitung dengan _Gaussian Probability Density Function (PDF)_. _PDF_ sendiri merupakan sebuah fungsi. Untuk setiap nilai yang dimasukkan ke fungsi ini akan menghitung probabilitas densitas. Namun yang perlu diingat __densitas__ bukanlah __probabilitas__. Densitas dapat berisikan __nilai 0__ dan __nilai positif apapun__, tidak terikat seperti probabilitas yang hanya dari _0 hingga 1_. Jika kamu mengintegralkan densitas pada jangkauan kontinyu maka hasilnya merupakan probabilitas.  Untuk penjelasan lebih lanjut mengenai _PDF_ kalian bisa menonton video [disini](https://www.youtube.com/watch?v=Fvi9A_tEmXQ "Penjelasan oleh Khan Academy").
+Probabilitas dari nilai x dihitung dengan _Gaussian Probability Density Function (PDF)_. _PDF_ sendiri merupakan sebuah fungsi. Untuk setiap nilai yang dimasukkan ke fungsi ini akan menghitung probabilitas densitas. Namun yang perlu diingat __densitas__ bukanlah __probabilitas__. Densitas dapat berisikan __nilai 0__ dan __nilai positif apapun__, tidak terikat seperti probabilitas yang hanya dari __0 hingga 1__. Jika kamu mengintegralkan densitas pada jangkauan kontinyu maka hasilnya merupakan probabilitas.  Untuk penjelasan lebih lanjut mengenai _PDF_ kalian bisa menonton video [disini](https://www.youtube.com/watch?v=Fvi9A_tEmXQ "Penjelasan oleh Khan Academy").
 
-Ketika membuat prediksi, parameter-parameter dibawah dimasukkan ke _GPDF_ dengan nilai masukan baru untuk sebuah variabel dan akan menyajikan estimasi probabilitas dari nilai masukan baru untuk sebuah kelas
+Ketika membuat prediksi, parameter-parameter dibawah dimasukkan ke _GPDF_ dengan nilai masukan baru untuk sebuah variabel dan akan menyajikan estimasi probabilitas dari nilai masukan baru untuk sebuah kelas:
 
 ![Rumus 13](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/13.png)
 
