@@ -92,7 +92,9 @@ Selain menjadi *classifier*, Naive Bayes dapat dimanfaatkan untuk **pendekatan**
 
 ## Implementasi pada Orange
 
-to be continued 🙏
+Pada Orange Data Mining, aplikasi Naive Bayes cukup _straightforward_. Kita bisa menggunakan widget bernama `Naive Bayes` yang hanya bekerja pada tugas klasifikasi. Gunakan dataset [ini](https://archive.ics.uci.edu/ml/machine-learning-databases/00562/Shill%20Bidding%20Dataset.csv) untuk mencoba model yang kamu buat. Dokumentasi widget ini bisa dilihat pada halaman [ini](https://orange.biolab.si/widget-catalog/model/naivebayes/).
+
+![Workflow](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/workflow.png "Workflow")
 
 ## Referensi
 
