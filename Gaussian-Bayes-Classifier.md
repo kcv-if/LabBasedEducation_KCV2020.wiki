@@ -42,7 +42,26 @@ Dimana:
 
 ## Melakukan Prediksi dengan Model Gaussian Naive Bayes
 
+Probabilitas dari nilai x dihitung dengan _Gaussian Probability Density Function (PDF)_. Untuk penjelasan lebih lanjut mengenai _PDF_ kalian bisa menonton video [disini](https://www.youtube.com/watch?v=Fvi9A_tEmXQ "Penjelasan oleh Khan Academy").
 
+Ketika membuat prediksi, parameter-parameter dibawah dimasukkan ke _GPDF_ dengan nilai masukan baru untuk sebuah variabel dan akan menyajikan estimasi probabilitas dari nilai masukan baru untuk sebuah kelas
+
+![Rumus 13](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/13.png)
+
+Dimana:
+
+* pdf adalah _Gaussian PDF_
+* x merupakan nilai masukan
+* n adalah jumlah total data
+* xi adalah nilai spesifik dari variabel x untuk data ke-i
+
+## Tambahan
+
+Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan kecepatan 1.5 🏃‍♂️🏃‍♀️
+
+[![Watch this on 1.5 speed!](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/g_naive_bayes_video.png)](https://www.youtube.com/watch?v=H3EjCKtlVog "Watch this on 1.5 speed!")
+
+Pada Orange Data Mining sejauh yang saya eksplorasi tak ada Gaussian Naive Bayes. Namun, kalian bisa mengeksplorasinya di bahasa pemrograman seperti Python yang telah mengakomodasinya dalam library scikit-learn.
 
 ## Referensi
 
