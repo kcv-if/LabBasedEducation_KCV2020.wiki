@@ -6,11 +6,15 @@ Naive Bayes dapat digunakan pada atribut bernilai riil atu kontinya, pada umumny
 
 ## Representasi yang Digunakan
 
-Sebelumnya di Naive Bayes, kita menghitung probabilitas untuk nilai masukan setiap kelas menggunakan frekuensi. Dengan nilai riil atau kontinyu, kita dapat menghitung rataan dan deviasi standar dari nilai masukan (x) untuk tiap kelas untuk merangkum distribusi. Artinya, selain probabilitas untuk setiap kelas, kita juga harus menyimpan rataan dan deviasi standar untuk setiap variabel input untuk setiap kelas.
+Sebelumnya di Naive Bayes, kita menghitung probabilitas untuk nilai masukan setiap kelas menggunakan frekuensi. Dengan nilai riil atau kontinyu, kita dapat menghitung rataan dan deviasi standar dari nilai masukan (x) untuk tiap kelas untuk merangkum distribusi. Artinya, selain probabilitas untuk setiap kelas, kita juga harus menyimpan **rataan** dan **deviasi standar** untuk setiap variabel input untuk setiap kelas.
 
-**Rataan** adalah nilai yang didapat dari akumulasi seluruh data per banyaknya data. **Deviasi** secara umum merupakan jarak antara sebuah data dengan rataannya.
+**Rataan** adalah nilai yang didapat dari akumulasi seluruh data per banyaknya data.
 
-Deviasi terbentuk dari varian atau ragam. **Varian**  sendiri merupakan rataan dari akumulasi pangkat dua selisih data dari rataannya.
+![Rumus 11](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/11.png)
+
+**Deviasi** secara umum merupakan jarak antara sebuah data dengan rataannya. Deviasi terbentuk dari varian atau ragam. **Varian**  sendiri merupakan rataan dari akumulasi pangkat dua selisih data dari rataannya. **Deviasi standar** merupakan bentuk standar dari deviasi atau akar pangkat dua dari varian.
+
+![Rumus 12](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/12.png)
 
 Ilustrasi:
 
@@ -21,8 +25,6 @@ Ilustrasi:
 ![Perhitungan selisih dari rataanya untuk varian](https://www.mathsisfun.com/data/images/statistics-dogs-deviation.gif "Perhitungan selisih dari rataanya untuk varian")
 
 ![Setelah mendapatkan varian kita bisa mendapatkan deviasi standar](https://www.mathsisfun.com/data/images/statistics-standard-deviation.gif "Setelah mendapatkan varian kita bisa mendapatkan deviasi standar")
-
-**Deviasi standar** merupakan bentuk standar dari deviasi atau akar pangkat dua dari varian.
 
 ## Pembelajaran Naive Bayes
 
