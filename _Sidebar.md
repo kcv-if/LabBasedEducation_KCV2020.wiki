@@ -27,6 +27,7 @@
 * [Polynomial Regression](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/Polynomial-Regression)
 
 ### Clustering
+* [KMeans](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/KMeans)
 
 ## Other Resources
 
