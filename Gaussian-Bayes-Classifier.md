@@ -42,7 +42,7 @@ Dimana:
 
 ## Melakukan Prediksi dengan Model Gaussian Naive Bayes
 
-Probabilitas dari nilai x dihitung dengan _Gaussian Probability Density Function (PDF)_. Untuk penjelasan lebih lanjut mengenai _PDF_ kalian bisa menonton video [disini](https://www.youtube.com/watch?v=Fvi9A_tEmXQ "Penjelasan oleh Khan Academy").
+Probabilitas dari nilai x dihitung dengan _Gaussian Probability Density Function (PDF)_. Untuk penjelasan lebih lanjut mengenai _PDF_ kalian bisa menonton video [disini](https://www.youtube.com/watch?v=Fvi9A_tEmXQ "Penjelasan oleh Khan Academy"). 
 
 Ketika membuat prediksi, parameter-parameter dibawah dimasukkan ke _GPDF_ dengan nilai masukan baru untuk sebuah variabel dan akan menyajikan estimasi probabilitas dari nilai masukan baru untuk sebuah kelas
 
@@ -51,9 +51,14 @@ Ketika membuat prediksi, parameter-parameter dibawah dimasukkan ke _GPDF_ dengan
 Dimana:
 
 * pdf adalah _Gaussian PDF_
+* mean adalah rataan data (dilambangkan _miu_)
+* sd adalah nilai deviasi standar data (dilambangkan _tau_ / _sigma_)
 * x merupakan nilai masukan
-* n adalah jumlah total data
-* xi adalah nilai spesifik dari variabel x untuk data ke-i
+* phi dan e merupakan konstanta
+
+Kita dapat memasukkan probabilitas ini ke persamaan seperti pada Naive Bayes sebelumnya dengan nilai riil atau kontinyu. Misalnya, mengadaptasi perhitungan sebelumnya untuk nilai `weather` dan `car`:
+
+![Rumus 14](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/14.png)
 
 ## Tambahan
 
@@ -61,7 +66,7 @@ Untuk gambaran umum yang lebih jelas, kami sarankan tonton video berikut dengan 
 
 [![Watch this on 1.5 speed!](https://github.com/kcv-if/LabBasedEducation_KCV2020/wiki/image/g_naive_bayes_video.png)](https://www.youtube.com/watch?v=H3EjCKtlVog "Watch this on 1.5 speed!")
 
-Pada Orange Data Mining sejauh yang saya eksplorasi tak ada Gaussian Naive Bayes. Namun, kalian bisa mengeksplorasinya di bahasa pemrograman seperti Python yang telah mengakomodasinya dalam library scikit-learn.
+Pada Orange Data Mining sejauh yang kami eksplorasi tak ada Gaussian Naive Bayes. Namun, kalian bisa mengeksplorasinya di bahasa pemrograman seperti `Python` yang telah mengakomodasinya dalam library `scikit-learn`.
 
 ## Referensi
 
