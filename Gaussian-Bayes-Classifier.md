@@ -13,13 +13,14 @@ Sebelumnya di Naive Bayes, kita menghitung probabilitas untuk nilai masukan seti
 Deviasi terbentuk dari varian atau ragam. **Varian**  sendiri merupakan rataan dari akumulasi pangkat dua selisih data dari rataannya.
 
 Ilustrasi:
-![Pengukuran tinggi anjing untuk mengetahui rataanya](https://www.mathsisfun.com/data/images/statistics-dogs-graph.gif)
 
-![Plotting rataan kembali](https://www.mathsisfun.com/data/images/statistics-dogs-mean.gif)
+![Pengukuran tinggi anjing untuk mengetahui rataanya](https://www.mathsisfun.com/data/images/statistics-dogs-graph.gif "Pengukuran tinggi anjing untuk mengetahui rataanya")
 
-![Perhitungan selisih dari rataanya untuk varian](https://www.mathsisfun.com/data/images/statistics-dogs-deviation.gif)
+![Plotting rataan kembali](https://www.mathsisfun.com/data/images/statistics-dogs-mean.gif "Plotting rataan kembali")
 
-![Setelah mendapatkan varian kita bisa mendapatkan deviasi standar](https://www.mathsisfun.com/data/images/statistics-standard-deviation.gif)
+![Perhitungan selisih dari rataanya untuk varian](https://www.mathsisfun.com/data/images/statistics-dogs-deviation.gif "Perhitungan selisih dari rataanya untuk varian")
+
+![Setelah mendapatkan varian kita bisa mendapatkan deviasi standar](https://www.mathsisfun.com/data/images/statistics-standard-deviation.gif "Setelah mendapatkan varian kita bisa mendapatkan deviasi standar")
 
 **Deviasi standar** merupakan bentuk standar dari deviasi atau akar pangkat dua dari varian.
 
